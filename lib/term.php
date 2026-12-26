@@ -69,7 +69,7 @@ if ( ! class_exists( 'JsmStmTerm' ) ) {
 			/*
 			 * Keep the original 800px width for the form table and allow metaboxes to take the screen width.
 			 */
-			echo '<style type="text/css">';
+			echo '<style>';
 			echo 'div.wrap form#edittag { max-width:none; }';
 			echo 'div.wrap form#edittag table.form-table { max-width:800px; }';
 			echo '</style>' . "\n";
