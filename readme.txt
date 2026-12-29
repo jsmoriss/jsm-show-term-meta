@@ -88,6 +88,20 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
+**Version 4.11.0-dev.1 (2026/12/29)**
+
+* **New Features**
+	* None.
+* **Improvements**
+	* Updated jQuery code for future jQuery v4 compatibility.
+* **Bugfixes**
+	* None.
+* **Developer Notes**
+	* None.
+* **Requires At Least**
+	* PHP v7.4.33.
+	* WordPress v6.0.
+
 **Version 4.10.0 (2026/12/26)**
 
 * **New Features**
@@ -145,6 +159,10 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 	* WordPress v6.0.
 
 == Upgrade Notice ==
+
+= 4.11.0-dev.1 =
+
+(2026/12/29) Updated jQuery code for future jQuery v4 compatibility.
 
 = 4.10.0 =
 
